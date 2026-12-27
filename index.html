@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio cá nhân của Lê Minh Nghĩa — Sinh viên CNTT định hướng Frontend Developer." />
+  <title>Lê Minh Nghĩa — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">LMN.</a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Mở menu điều hướng">☰</button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Điều hướng chính">
+        <a href="#hero">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+        <a href="cv.pdf" target="_blank" rel="noopener">Tải CV</a>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Chuyển giao diện sáng tối">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="pill">MSSV: 25115053125225</p>
+          <h1>Lê Minh Nghĩa</h1>
+          <p class="role">Sinh viên Công nghệ thông tin — Định hướng Frontend Developer</p>
+          <p class="muted">
+            Xây dựng giao diện web rõ ràng, chuẩn ngữ nghĩa và đáp ứng tốt trên điện thoại lẫn máy tính bằng HTML5, CSS3 và JavaScript thuần.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">Xem dự án</a>
+            <a href="#contact" class="btn">Liên hệ</a>
+          </div>
+        </div>
+        <img src="assets/images/anhdaidien.jpg" alt="Ảnh đại diện Lê Minh Nghĩa" class="avatar" />
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2>Giới thiệu bản thân</h2>
+          <p>
+            Mình là Lê Minh Nghĩa, sinh viên ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng. Mình tập trung rèn luyện nền tảng HTML5, CSS3 và JavaScript thuần để hiểu rõ cách trình duyệt dựng bố cục, xử lý sự kiện và tối ưu khả năng truy cập mà không phụ thuộc thư viện nặng. Trong các bài tập học phần, mình chú trọng tính nhất quán của giao diện, kiểm tra lỗi trên nhiều kích thước màn hình và ghi chú mã nguồn dễ đọc. Mục tiêu ngắn hạn của mình là hoàn thiện bộ dự án cá nhân và tìm cơ hội thực tập Frontend Developer.
+          </p>
+          <div class="actions">
+            <a href="cv.pdf" target="_blank" rel="noopener" class="btn primary">Xem / Tải CV (PDF)</a>
+          </div>
+        </div>
+
+        <div class="card stack">
+          <h3>Học vấn &amp; Điểm mạnh</h3>
+          <p><strong>Trường:</strong> Đại học Sư phạm Kỹ thuật — Đại học Đà Nẵng</p>
+          <p><strong>Ngành:</strong> Công nghệ thông tin (2025 – Hiện tại)</p>
+          <ul class="list">
+            <li>Cẩn thận với bố cục, khoảng cách và độ tương phản.</li>
+            <li>Chủ động tự gỡ lỗi HTML/CSS/JS và quản lý phiên bản Git.</li>
+            <li><strong>Mục tiêu ngắn hạn:</strong> Thực tập Frontend Developer.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>Kỹ năng</h2>
+        <p class="muted note">Mức phần trăm dưới đây là mức tự đánh giá trong quá trình học tập.</p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Kỹ năng chuyên môn</h3>
+            <ul class="skill-list">
+              <li><strong>HTML5</strong> — 85% (tự đánh giá): Thẻ ngữ nghĩa, form, <code>&lt;dialog&gt;</code>.</li>
+              <li><strong>CSS3</strong> — 80% (tự đánh giá): Flexbox, Grid, biến CSS, responsive.</li>
+              <li><strong>JavaScript thuần</strong> — 75% (tự đánh giá): DOM, lọc thẻ, validate, <code>localStorage</code>.</li>
+              <li><strong>Git &amp; GitHub</strong> — 75% (tự đánh giá): Quản lý mã nguồn và GitHub Pages.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Kỹ năng bổ trợ</h3>
+            <ul class="skill-list">
+              <li><strong>Làm việc nhóm</strong> — 80% (tự đánh giá): Chia việc và họp nhóm bài tập môn.</li>
+              <li><strong>Quản lý thời gian</strong> — 78% (tự đánh giá): Chia mốc hoàn thiện và kiểm thử.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Dự án cá nhân</h2>
+          <div class="filters" role="group" aria-label="Lọc dự án">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Tất cả</button>
+            <button type="button" class="filter-btn" data-filter="website" aria-pressed="false">Website</button>
+            <button type="button" class="filter-btn" data-filter="application" aria-pressed="false">Application</button>
+            <button type="button" class="filter-btn" data-filter="ui" aria-pressed="false">Thiết kế giao diện</button>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project" data-category="website">
+            <img src="assets/images/portfolio.jpg" alt="Minh họa Portfolio cá nhân" class="thumb" />
+            <span class="tag">Website</span>
+            <h3>Portfolio Cá Nhân (Bài tập cuối kì)</h3>
+            <p class="muted">Mục tiêu: Trang giới thiệu 8 khu vực thuần HTML/CSS/JS.</p>
+            <p><strong>Công nghệ:</strong> HTML5, CSS3, JS thuần</p>
+            <p><strong>Vai trò:</strong> Thiết kế, lập trình và kiểm thử.</p>
+            <div class="actions">
+              <button type="button" class="btn primary sm" data-project="portfolio">Xem chi tiết</button>
+              <a href="https://minhnghia113.github.io/Portfolio/" target="_blank" rel="noopener">Demo</a>
+              <a href="https://github.com/minhnghia113/portfolio" target="_blank" rel="noopener">Mã nguồn</a>
+            </div>
+          </article>
+
+          <article class="card project" data-category="application">
+            <img src="assets/images/qltv.jpg" alt="Minh họa Quản lý thư viện" class="thumb" />
+            <span class="tag">Application</span>
+            <h3>Quản Lý Thư Viện &amp; Sách</h3>
+            <p class="muted">Mục tiêu: Bài tập học phần quản lý sách và tra cứu.</p>
+            <p><strong>Công nghệ:</strong> Lập trình hướng đối tượng</p>
+            <p><strong>Vai trò:</strong> Xây dựng cấu trúc dữ liệu và luồng xử lý.</p>
+            <div class="actions">
+              <button type="button" class="btn primary sm" data-project="library">Xem chi tiết</button>
+              <a href="https://github.com/minhnghia113/QUANLYTHUVIEN" target="_blank" rel="noopener">Mã nguồn</a>
+            </div>
+          </article>
+
+          <article class="card project" data-category="ui">
+            <img src="assets/images/anhminhhoa.jpg" alt="Minh họa giao diện học liệu" class="thumb" />
+            <span class="tag">Thiết kế giao diện</span>
+            <h3>Bộ Thẻ &amp; Bố Cục Học Liệu</h3>
+            <p class="muted">Mục tiêu: Chuẩn hóa thẻ dự án, bộ lọc và chế độ sáng/tối.</p>
+            <p><strong>Công nghệ:</strong> CSS Grid, Flexbox, Custom Properties</p>
+            <p><strong>Vai trò:</strong> Thiết kế hệ thống màu, chữ và trạng thái focus.</p>
+            <div class="actions">
+              <button type="button" class="btn primary sm" data-project="ui">Xem chi tiết</button>
+              <a href="https://github.com/minhnghia113" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="container">
+        <h2>Học vấn, kinh nghiệm và hoạt động</h2>
+        <ol class="timeline">
+          <li class="card">
+            <strong>2025 – Hiện tại</strong>
+            <h3>Sinh viên CNTT — ĐH Sư phạm Kỹ thuật Đà Nẵng</h3>
+            <p class="muted">Học các môn nền tảng về lập trình và thiết kế web.</p>
+          </li>
+          <li class="card">
+            <strong>2025 – 2026</strong>
+            <h3>Bài tập thực hành Thiết kế web</h3>
+            <p class="muted">Xây dựng giao diện responsive, modal và biểu mẫu kiểm tra phía client.</p>
+          </li>
+          <li class="card">
+            <strong>2026</strong>
+            <h3>Quản lý mã nguồn &amp; xuất bản GitHub Pages</h3>
+            <p class="muted">Đưa dự án cá nhân lên GitHub và kiểm tra liên kết trước khi nộp.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Liên hệ</h2>
+          <p>Email: <a href="mailto:minhnghia112113@gmail.com">minhnghia112113@gmail.com</a></p>
+          <ul class="list">
+            <li><a href="https://github.com/minhnghia113" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.facebook.com/xon.xi.3344/" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+          <p class="muted note">Biểu mẫu mô phỏng phía client, không có backend.</p>
+        </div>
+
+        <form class="card form" id="contact-form" novalidate>
+          <label>
+            Họ tên
+            <input type="text" id="name" required />
+            <small class="err" id="err-name"></small>
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" required />
+            <small class="err" id="err-email"></small>
+          </label>
+          <label>
+            Chủ đề
+            <input type="text" id="subject" required />
+            <small class="err" id="err-subject"></small>
+          </label>
+          <label>
+            Nội dung
+            <textarea id="message" rows="4" required></textarea>
+            <small class="err" id="err-message"></small>
+          </label>
+          <button type="submit" class="btn primary">Gửi liên hệ</button>
+          <p class="status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p>Lê Minh Nghĩa — <span id="year">2026</span></p>
+        <p class="muted">Nguồn: Ảnh cá nhân &amp; học liệu <code>assets/images/anhdaidien.jpg</code>, <code>portfolio.jpg</code>, <code>qltv.jpg</code>, <code>anhminhhoa.jpg</code>; biểu tượng Unicode chuẩn.</p>
+      </div>
+      <div class="actions">
+        <a href="https://github.com/minhnghia113" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.facebook.com/xon.xi.3344/" target="_blank" rel="noopener">Facebook</a>
+        <button type="button" class="btn sm" id="back-to-top">Về đầu trang</button>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" class="dialog">
+    <div class="dialog-head">
+      <h3 id="dialog-title">Chi tiết dự án</h3>
+      <button type="button" id="close-dialog" class="btn sm" aria-label="Đóng">✕</button>
+    </div>
+    <div id="dialog-body" class="dialog-body"></div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
